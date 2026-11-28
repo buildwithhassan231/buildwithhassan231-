@@ -18,9 +18,9 @@
 
 I'm a Frontend Developer with 3 years of experience building responsive web applications using **React.js, Next.js, TypeScript, and Tailwind CSS** for international clients across e-commerce, real estate, and charity platforms. I completed a 3-year Advanced Diploma in Software Engineering (ADSE) at Aptech.
 
-- Frontend Developer, Bidec Solutions — Aug 2025 – Aug 2026, Karachi, Pakistan
-- Frontend Developer, Techversol — Jun 2024 – Jul 2025, Karachi, Pakistan
-- Full Stack Engineer, Global Iconic — Feb 2023 – Nov 2023, Karachi, Pakistan
+- Frontend Developer, Bidec Solutions — Aug 2025 – Aug 2026
+- Frontend Developer, Techversol — Jun 2024 – Jul 2025
+- Full Stack Engineer, Global Iconic — Feb 2023 – Nov 2023
 
 I translate Figma designs into responsive, reusable UI, integrate REST APIs, optimise frontend performance, and build multilingual English/Arabic (RTL) experiences.
 
