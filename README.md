@@ -7,7 +7,7 @@
 📍 Riyadh, Saudi Arabia • Currently based in Saudi Arabia with transferable Iqama • Seeking a Frontend Developer role in Riyadh
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-nextjs-iota-dusky.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-merndev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassan-developer/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanwebdev3@gmail.com)
 
 > My main GitHub profile is [@buildwithhassan231](https://github.com/buildwithhassan231) — this repository is an older copy of that profile README.
@@ -40,5 +40,5 @@ React, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Redux, Zustan
 I'm actively open to **Frontend Developer roles in Riyadh, Saudi Arabia**.
 
 - Portfolio: https://portfolio-nextjs-iota-dusky.vercel.app
-- LinkedIn: https://www.linkedin.com/in/hassan-merndev/
+- LinkedIn: https://www.linkedin.com/in/muhammad-hassan-developer/
 - Email: hassanwebdev3@gmail.com
