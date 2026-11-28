@@ -2,94 +2,43 @@
 
 # Muhammad Hassan
 
-### MERN Stack Developer &nbsp;|&nbsp; Frontend Specialist &nbsp;|&nbsp; Building for Remote & Freelance Work
+### Frontend Developer | React.js, Next.js & TypeScript
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Frontend+Developer;Growing+into+MERN+Stack;Clean+Code%2C+Clean+UI;Open+to+Remote+%26+Freelance+Work" alt="Typing SVG" />
+📍 Riyadh, Saudi Arabia • Currently based in Saudi Arabia with transferable Iqama • Seeking a Frontend Developer role in Riyadh
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-nextjs-iota-dusky.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-merndev/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanwebdev3@gmail.com)
 
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Location-Karachi%2C_Pakistan-informational?style=flat-square" />
-<img src="https://komarev.com/ghpvc/?username=buildwithhassan231&style=flat-square&color=blue" alt="Profile views" />
+> My main GitHub profile is [@buildwithhassan231](https://github.com/buildwithhassan231) — this repository is an older copy of that profile README.
 
 </div>
-
-<br/>
 
 ## About Me
 
-I'm a Frontend Developer from Karachi, Pakistan, with practical experience building responsive, user-focused web interfaces using **React**, **JavaScript**, **HTML**, and **CSS**. I completed a professional software development diploma at **Aptech** and worked as a Frontend Developer before transitioning into independent growth.
+I'm a Frontend Developer with 3 years of experience building responsive web applications using **React.js, Next.js, TypeScript, and Tailwind CSS** for international clients across e-commerce, real estate, and charity platforms. I completed a 3-year Advanced Diploma in Software Engineering (ADSE) at Aptech.
 
-I'm currently deepening my expertise across the **MERN Stack** — MongoDB, Express.js, React, and Node.js — with the goal of delivering complete, end-to-end web solutions rather than frontend work alone.
+- Frontend Developer, Bidec Solutions — Aug 2025 – Aug 2026, Karachi, Pakistan
+- Frontend Developer, Techversol — Jun 2024 – Jul 2025, Karachi, Pakistan
+- Full Stack Engineer, Global Iconic — Feb 2023 – Nov 2023, Karachi, Pakistan
 
-- 🔭 Currently building full-stack projects using the MERN Stack
-- 🌱 Sharpening backend fundamentals: REST APIs, authentication, and database design
-- 🎯 Working toward long-term remote employment and freelance client work
-- 🤝 Open to collaboration on real-world projects and long-term contracts
-- 📍 Based in Karachi, Pakistan — available across time zones for remote work
-
-<br/>
+I translate Figma designs into responsive, reusable UI, integrate REST APIs, optimise frontend performance, and build multilingual English/Arabic (RTL) experiences.
 
 ## Tech Stack
 
-<div align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</div>
+React, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Redux, Zustand, Node.js, Express.js, MongoDB, MySQL, Git, GitHub, Vercel
 
-<br/>
+## Featured Projects — from my CV
 
-## Featured Project
-
-<div align="left">
-
-**[Real Estate Frontend](#)** — A modern, responsive real estate platform built with Next.js, React, and Tailwind CSS.
-Includes property listings, agent profiles, project showcases, and dedicated agent/admin dashboards.
-
-`Next.js` `React` `Tailwind CSS` `JavaScript`
-
-</div>
-
-> More full-stack MERN projects are in progress and will be added here as they're completed.
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=buildwithhassan231&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=buildwithhassan231&hide_border=true" alt="GitHub Streak" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithhassan231&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
-
-</div>
-
-<br/>
+- **[PropFind](https://realstatfrontend.vercel.app/)** — Role-based real estate platform, Next.js / React / Tailwind CSS
+- **[POB Trust](https://pob-new.vercel.app/)** — Healthcare & charity donation platform, Next.js / React / Tailwind CSS / Framer Motion
+- **[Disposable Bazaar](https://disposible-bazaar-persnal.vercel.app/)** — E-commerce platform, Next.js / React / Tailwind CSS
+- **[Personal Portfolio](https://portfolio-nextjs-iota-dusky.vercel.app)** — Developer portfolio, Next.js / React / Tailwind CSS / Framer Motion
 
 ## Let's Connect
 
-I'm actively open to **remote frontend/full-stack roles**, **freelance projects**, and **long-term collaborations**. If you're hiring or know a team that is, feel free to reach out — I'd welcome the conversation.
+I'm actively open to **Frontend Developer roles in Riyadh, Saudi Arabia**.
 
-<div align="left">
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
-</div>
-
-<br/>
-
-<div align="center">
-<i>Building a full-stack career, one project at a time.</i>
-</div>
+- Portfolio: https://portfolio-nextjs-iota-dusky.vercel.app
+- LinkedIn: https://www.linkedin.com/in/hassan-merndev/
+- Email: hassanwebdev3@gmail.com
